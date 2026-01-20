@@ -21,10 +21,10 @@
         <label for="email">*Email:</label><br>
         <input type="text" id="email" name="email" required><br><br>
 
-        <input type ="radio" id = "serviceType" name = "serviceType" required>
-        <label for = "serviceType">Pickup</label><br>
-        <input type ="radio" id = "serviceType" name = "serviceType" required>
-        <label for = "serviceType">Delivery</label><br><br>
+        <input type ="radio" id = "servicePickup" name = "serviceType" checked required>
+        <label for = "servicePickup">Pickup</label><br>
+        <input type ="radio" id = "serviceDelivery" name = "serviceType" required>
+        <label for = "serviceDelivery">Delivery</label><br><br>
 
         <label for = "proteinOption">Choose a protein:</label>
         <select id = "proteinOption" name = "proteinOption">
@@ -34,9 +34,10 @@
             <option value = "none">None</option>
         </select><br>
 
-        <br><label for = "extraInfo">Extra Info:</label><br>
-        <textarea></textarea><br><br>
-        
+        <br>
+        <label for = "extraInfo">Extra Info:</label><br>
+        <textarea id = "extraInfo" name = "extraInfo"></textarea><br><br>
+
         <input type = "checkbox" id = "ingredEgg" name = "Egg">
         <label for = "ingredEgg">Egg</label><br>
         <input type = "checkbox" id = "ingredG_Onion" name = "ingredG_Onion">
@@ -69,12 +70,5 @@
         <br>
         <input type = "submit" value="Submit">
     </form>
-
-    <!--This is an html comment-->
-    <script src="src/myjs.js">
-        //  JS comment
-    </script>
-
-    &nbsp; <!--Non blank space-->
 </body>
 </html>
