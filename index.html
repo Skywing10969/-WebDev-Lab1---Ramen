@@ -7,8 +7,9 @@
 </head>
 <body>
     <h1>Ramen Time</h1>
-    <p><img src="https://assets.bonappetit.com/photos/5e3c7a3c866b940008106763/4:3/w_4640,h_3480,c_limit/HLY-Veggie-Ramen-16x9.jpg" width="300" alt= "Picture of Ramen"> </p>
-    <form action="/action_page.php">
+    <p><img src="https://assets.bonappetit.com/photos/5e3c7a3c866b940008106763/4:3/w_4640,h_3480,c_limit/HLY-Veggie-Ramen-16x9.jpg" width="300" alt= "Picture of Ramen">
+    <img src="https://rachaelray.com/cdn/shop/articles/Ramen.jpg" width="400" alt= "Picture of Ramen"> </p>
+    <form method = "post" action="https://formtester.goodbytes.be/post.php">
         <label for="fname">*First Name:</label><br>
         <input type="text" id="fname" name="fname" required><br>
         <label for="lname">*Last Name:</label><br>
@@ -27,19 +28,47 @@
 
         <label for = "proteinOption">Choose a protein:</label>
         <select id = "proteinOption" name = "proteinOption">
+            <option value = "pork">Pork</option>
             <option value = "chicken">Chicken</option>
-            <option value = "chicken">Beef</option>
-            <option value = "chicken">Egg</option>
+            <option value = "beef">Beef</option>
+            <option value = "none">None</option>
         </select><br>
 
         <br><label for = "extraInfo">Extra Info:</label><br>
-        <input type = "text" id = "extraInfo" name = "extraInfo"><br><br>
+        <textarea></textarea><br><br>
         
-        <input type="submit" value="Submit">
+        <input type = "checkbox" id = "ingredEgg" name = "Egg">
+        <label for = "ingredEgg">Egg</label><br>
+        <input type = "checkbox" id = "ingredG_Onion" name = "ingredG_Onion">
+        <label for = "ingredG_Onion">Green Onion</label><br>
+        <input type = "checkbox" id = "ingredChashu" name = "ingredChashu">
+        <label for = "ingredChashu">Chashu</label><br>
+        <input type = "checkbox" id = "ingredBlackFungus" name = "ingredBlackFungus">
+        <label for = "ingredBlackFungus">Black Fungus</label><br>
+        <input type = "checkbox" id = "ingredShiitake" name = "ingredShiitake">
+        <label for = "ingredShiitake">Shiitake</label><br>  
+        <input type = "checkbox" id = "ingredBamboo" name = "ingredBamboo">
+        <label for = "ingredBamboo">Bamboo</label><br>
+        <input type = "checkbox" id = "ingredS_Kakuni" name = "ingredS_Kakuni">
+        <label for = "ingredS_Kakuni">Spicy Kakuni</label><br>
+        <input type = "checkbox" id = "ingredChili" name = "ingredChili">
+        <label for = "ingredChili">Chili</label><br>
+        <input type = "checkbox" id = "ingredScallop" name = "ingredScallop">
+        <label for = "ingredScallop">Scallop</label><br>
+        <input type = "checkbox" id = "ingredTomato" name = "ingredTomato">
+        <label for = "ingredTomato">Tomato</label><br>
+        <input type = "checkbox" id = "ingredEggplant" name = "Eggplant">
+        <label for = "ingredEggplant">Eggplant</label><br>
+        <input type = "checkbox" id = "ingredCorn" name = "ingredCorn">
+        <label for = "ingredCorn">Corn</label><br>
+        <input type = "checkbox" id = "ingredMeatballs" name = "ingredMeatballs">
+        <label for = "ingredMeatballs">Meatballs</label><br>
+        <input type = "checkbox" id = "ingredDaikon" name = "Daikon">
+        <label for = "ingredDaikon">Daikon</label><br>
+
+        <br>
+        <input type = "submit" value="Submit">
     </form>
-
-
-    <p><img src="https://rachaelray.com/cdn/shop/articles/Ramen.jpg" width="300" alt= "Picture of Ramen"> </p>
 
     <!--This is an html comment-->
     <script src="src/myjs.js">
